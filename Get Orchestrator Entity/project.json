@@ -1,0 +1,77 @@
+{
+  "name": "Get Orchestrator Entity",
+  "projectId": "77f146a6-ae4d-46af-9b65-0a0f6ede1382",
+  "main": "GetOrchestratorUser.xaml",
+  "dependencies": {
+    "UiPath.IntegrationService.Activities": "1.25.0-beta.20260414.4",
+    "UiPath.System.Activities": "26.2.4",
+    "UiPath.WebAPI.Activities": "2.4.0"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "26.0.0.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "isNonProd": false,
+    "requiresUserInteraction": false,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "entryPoints": [
+    {
+      "filePath": "GetFolders.xaml",
+      "uniqueId": "43eaf043-6490-4b59-9cda-822b4a71d388",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "GetJobs.xaml",
+      "uniqueId": "c348cbc3-a828-4611-ab4b-4154549cdd0f",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "GetOrchestratorUser.xaml",
+      "uniqueId": "7e6be3d6-a2a4-4358-b9cb-0a20932e46d6",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "GetLogs.xaml",
+      "uniqueId": "66fcd37c-04d9-4950-9021-c22e5e0ad2d4",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Portable"
+}

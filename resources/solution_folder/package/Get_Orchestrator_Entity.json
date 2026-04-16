@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Get Orchestrator Entity",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "4b2ebe32-ca42-4fcc-acf1-63e4fc17d7b6",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Get Orchestrator Entity",
+      "description": null
+    },
+    "locks": [],
+    "key": "9db17ae3-8a8c-45ef-9101-110ee9e40d12"
+  }
+}

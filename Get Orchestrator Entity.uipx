@@ -1,0 +1,13 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "647626c5-d26f-4877-7acb-08de72f6a246",
+  "Projects": [
+    {
+      "Type": "Process",
+      "ProjectRelativePath": "Get Orchestrator Entity/project.uiproj",
+      "Id": "4b2ebe32-ca42-4fcc-acf1-63e4fc17d7b6"
+    }
+  ],
+  "AutomationHubIdeaUrl": null
+}
